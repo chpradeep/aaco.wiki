@@ -14,10 +14,14 @@ Welcome to the aaco wiki!
  2. Set up material admin dashboard ui theme from here.
     2.1 update package.json with follwoing libs.
          
-    "@angular/cdk": "~10.0.1",
-    "@angular/flex-layout": "^10.0.0-beta.32",
-    "@angular/google-maps": "^10.0.1",
-    "@angular/material": "^10.0.1",
-    "chart.js": "^2.9.3",
-    "ng2-charts": "^2.3.2"
+*      "@angular/cdk": "~10.0.1",
+*      "@angular/flex-layout": "^10.0.0-beta.32",
+*      "@angular/google-maps": "^10.0.1",
+*      "@angular/material": "^10.0.1",
+*      "chart.js": "^2.9.3",
+*      "ng2-charts": "^2.3.2"
+
+     2.2 npm install
+     2.3 copy src/style.scss , src/scss , src/assets/fornts from theme app. 
+
 
